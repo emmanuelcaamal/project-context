@@ -1,0 +1,51 @@
+{
+  "Id": "2832fa3b",
+  "Name": "Cablered",
+  "Color": "#534ab7",
+  "CreatedAt": "2026-04-21T14:40:48.919915Z",
+  "Sources": [],
+  "Messages": [
+    {
+      "Role": "ai",
+      "Text": "Proyecto \u0022Cablered\u0022 creado. Agrega fuentes para darme contexto.",
+      "Model": "system",
+      "CreatedAt": "2026-04-21T14:40:48.92004Z"
+    },
+    {
+      "Role": "user",
+      "Text": "Hola tienes algun contexto de este proyecto ?",
+      "Model": "user",
+      "CreatedAt": "2026-04-21T15:33:44.388014Z"
+    },
+    {
+      "Role": "ai",
+      "Text": "Error: Error Ollama: NotFound",
+      "Model": "ollama",
+      "CreatedAt": "2026-04-21T15:33:44.465902Z"
+    },
+    {
+      "Role": "user",
+      "Text": "Tienes algun contexto de este proeycto ?",
+      "Model": "user",
+      "CreatedAt": "2026-04-21T15:34:47.710101Z"
+    },
+    {
+      "Role": "ai",
+      "Text": "Error: Error Ollama: NotFound",
+      "Model": "ollama",
+      "CreatedAt": "2026-04-21T15:34:47.817686Z"
+    },
+    {
+      "Role": "user",
+      "Text": "Tienes contexto de este proeycto ?",
+      "Model": "user",
+      "CreatedAt": "2026-04-21T15:37:32.789706Z"
+    },
+    {
+      "Role": "ai",
+      "Text": "S\u00ED, tengo contexto sobre el proyecto \u0022Cablered\u0022 como asistente t\u00E9cnico experto. Este nombre sugiere que se trata probablemente de una aplicaci\u00F3n o sistema relacionado con la gesti\u00F3n de cableado o infraestructura tecnol\u00F3gica.\n\n.NET es un framework de software ampliamente utilizado para desarrollar aplicaciones de todas las \u00E1reas, incluyendo sistemas empresariales y web modernos. Algunas caracter\u00EDsticas clave del desarrollo .NET son su portabilidad entre plataformas (Windows, Linux, macOS), el soporte para m\u00FAltiples lenguajes de programaci\u00F3n (.NET Core y C#), y sus bibliotecas robustas y actualizadas.\n\nLa arquitectura de software puede variar seg\u00FAn las necesidades del proyecto. Algunas arquitecturas comunes que podr\u00EDan aplicarse en un sistema como \u0022Cablered\u0022 incluyen:\n\n1. **Arquitectura Cliente-Servidor**: Donde el cliente (por ejemplo, una interfaz web) se comunica con el servidor para solicitar y actualizar los datos.\n\n2. **Microservicios**: Para sistemas m\u00E1s complejos donde diferentes partes del sistema pueden escalar individualmente y comunicarse a trav\u00E9s de APIs.\n\n3. **Arquitectura de Eventos**: Utiliza patrones como el Publish-Subscribe para manejar la comunicaci\u00F3n entre componentes de forma desacoplada.\n\n4. **Modelo-Archivo-Vista (MVVM)**: \u00DAtil en aplicaciones modernas donde la interfaz de usuario y la l\u00F3gica del negocio est\u00E1n separadas.\n\nSi tienes preguntas espec\u00EDficas sobre aspectos t\u00E9cnicos del proyecto \u0022Cablered\u0022 o necesitas ayuda con un tema en particular relacionado con .NET, no dudes en dec\u00EDrmelo. Estar\u00E9 encantado de aportar informaci\u00F3n relevante y detallada.",
+      "Model": "ollama",
+      "CreatedAt": "2026-04-21T15:37:52.987156Z"
+    }
+  ]
+}

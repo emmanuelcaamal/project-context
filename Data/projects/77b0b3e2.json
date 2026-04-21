@@ -1,0 +1,15 @@
+{
+  "Id": "77b0b3e2",
+  "Name": "ApoloNet",
+  "Color": "#534ab7",
+  "CreatedAt": "2026-04-21T14:42:53.673268Z",
+  "Sources": [],
+  "Messages": [
+    {
+      "Role": "ai",
+      "Text": "Proyecto \u0022ApoloNet\u0022 creado. Agrega fuentes para darme contexto.",
+      "Model": "system",
+      "CreatedAt": "2026-04-21T14:42:53.673277Z"
+    }
+  ]
+}
